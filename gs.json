@@ -1,22 +1,22 @@
 {
-    "version": "0.20.1",
+    "version": "0.21.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.20.1/gitstack_0.20.1_windows_amd64.zip",
+            "url": "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.21.0/gitstack_0.21.0_windows_amd64.zip",
             "bin": [
                 "gs.exe"
             ],
-            "hash": "31a23bebf988ddae4c358644247d37dda8a1d16e9a151ed240ad86ad23bff231"
+            "hash": "876b743bafe581d6161b8cc5893e4b01735d4b5197ffcc946bcd56df5d88cc2e"
         },
         "arm64": {
-            "url": "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.20.1/gitstack_0.20.1_windows_arm64.zip",
+            "url": "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.21.0/gitstack_0.21.0_windows_arm64.zip",
             "bin": [
                 "gs.exe"
             ],
-            "hash": "29a535420a098c4b71b446144042822b0621fad3b9b45d780c0b9295443727a8"
+            "hash": "27eea7b67f4bad06bda382a216d0105919795efb5592207b9d5af5d452fb8536"
         }
     },
     "homepage": "https://gitstack.sh",
-    "license": "Proprietary",
+    "license": "Apache-2.0",
     "description": "A small, opinionated stacked-diff tool for git."
 }
