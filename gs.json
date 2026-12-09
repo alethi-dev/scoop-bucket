@@ -1,19 +1,19 @@
 {
-    "version": "0.22.0",
+    "version": "0.22.1",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.22.0/gitstack_0.22.0_windows_amd64.zip",
+            "url": "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.22.1/gitstack_0.22.1_windows_amd64.zip",
             "bin": [
                 "gs.exe"
             ],
-            "hash": "0a52576e0e849ea3f4a588d7634077e1516de4bc9a516dcca86cb85acb07ca4e"
+            "hash": "151ce791cf554d2e5b22341aa9637d00f4e00544ed545548434542071b14a02a"
         },
         "arm64": {
-            "url": "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.22.0/gitstack_0.22.0_windows_arm64.zip",
+            "url": "https://github.com/alethi-dev/gitstack-releases/releases/download/v0.22.1/gitstack_0.22.1_windows_arm64.zip",
             "bin": [
                 "gs.exe"
             ],
-            "hash": "356e95628cc47faf8118594493754b5afad8984eb0948c20585014d03a5fc4e7"
+            "hash": "7f9b58ace2b1d89231fd6b8c66ba5a611055c2dda7926dc43f9732ef894055ff"
         }
     },
     "homepage": "https://gitstack.sh",
